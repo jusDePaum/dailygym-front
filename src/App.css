@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
+
+
+@import "tailwindcss";
+
+
+@theme {
+  /* Colors */
+  --color-snow: #F6F8FF;
+
+  /* Fonts */
+  --font-gothic: "Science Gothic", sans-serif; /* Shock font */
+  --font-oswald: "Oswald", sans-serif; /* "Fancy" font as in ads */
+  --font-roboto: "Roboto", sans-serif; /* No need to introduce it anymore */
+}
